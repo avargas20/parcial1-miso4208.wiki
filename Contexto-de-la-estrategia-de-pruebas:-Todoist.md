@@ -25,12 +25,19 @@
 Se planea probar el flujo básico de sus funcionalidades principales, incluyendo las siguientes características:
 
 📌 Registro
+
 📌 Iniciar sesión
+
 📌 Crear proyecto
+
 📌 crear tarea
+
 📌 Agregar subtarea
+
 📌 Asignar tarea
+
 📌 Programar tarea
+
 📌 Priorizar tarea
 
 ## 4. Tipos y niveles de pruebas
