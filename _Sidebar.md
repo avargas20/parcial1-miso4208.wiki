@@ -1,6 +1,6 @@
 ## Contenido
 ### Todoist (web)
-🖥️ [Descrip. de la aplicación](https://github.com/avargas20/parcial1-miso4208/wiki/Carater%C3%ADsticas-de-la-aplicaci%C3%B3n:-Todoist)
+🖥️ [Descripión](https://github.com/avargas20/parcial1-miso4208/wiki/Carater%C3%ADsticas-de-la-aplicaci%C3%B3n:-Todoist)
 
 📃 [Estrategia de pruebas](https://github.com/avargas20/parcial1-miso4208/wiki/Contexto-de-la-estrategia-de-pruebas:-Todoist)
 
@@ -9,7 +9,7 @@
 ***
 
 ### RedReader (móvil) 
-📱 [Descrip. de la aplicación]()
+📱 [Descripión]()
 
 📃 [Estrategia de pruebas]()
 
