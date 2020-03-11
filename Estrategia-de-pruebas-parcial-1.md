@@ -1,9 +1,0 @@
-
-
-***
-
-## Objetivos
-
-## Presupuesto
-
-## Infraestructura
