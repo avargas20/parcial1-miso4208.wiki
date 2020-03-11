@@ -1,4 +1,4 @@
-## Parcial práctico 1
+## Contenido
 ### Todoist (web)
 [-](Descripción de la aplicación)
 [-](Estrategia de pruebas)
