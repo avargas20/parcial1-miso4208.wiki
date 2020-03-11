@@ -1,6 +1,6 @@
 **[Todoist](https://todoist.com/es)** es una aplicación para la gestión de tareas gratuita que funciona en múltiples plataformas y dispositivos, incluidos Windows, Android, Apple iOS, Mac y todos los principales navegadores web. 
 
-Ofrece un plan gratuito y premium cuyas características se describen a continuación:
+Ofrece una API desarrollada en Python para ser utilizada desde otros proyectos. Además cuenta con un plan gratuito y premium cuyas funcionalidades se describen a continuación:
 
 ## _Funcionalidades version gratuita_
 
