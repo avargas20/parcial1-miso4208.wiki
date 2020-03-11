@@ -2,7 +2,7 @@
 
 Ofrece un plan gratuito y premium cuyas características se describen a continuación:
 
-### _Funcionalidades version gratuita_
+## _Funcionalidades version gratuita_
 
 **Seguimiento de tareas:**
 
@@ -27,7 +27,7 @@ Ofrece un plan gratuito y premium cuyas características se describen a continua
 **Gráficas de cumplimiento**
 
 
-### _Funcionalidades version premium_
+## _Funcionalidades version premium_
 
 * Recordatorios en el teléfono, por email o al llegar a un lugar específico
 * Copias de seguridad automáticas
