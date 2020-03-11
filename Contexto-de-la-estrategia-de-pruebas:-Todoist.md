@@ -21,6 +21,9 @@
 * Aplicar pruebas E2E y Random Testing para identificar los posibles fallas en el plan gratuito.
 
 ## 3. Funcionalidades a probar
+
+Se planea probar el flujo básico de sus funcionalidades principales, incluyendo las siguientes características:
+
 * Registro
 * Iniciar sesión
 * Crear proyecto
@@ -31,7 +34,8 @@
 * Priorizar tarea
 
 ## 4. Tipos y niveles de pruebas
+
 | Nivel de prueba | Tipo de prueba |
 |-----------------|----------------|
-| Aceptación      | E2E            |
-| Aceptación      | Random testing |
+| Sistema         | E2E            |
+|                 | Random testing |
