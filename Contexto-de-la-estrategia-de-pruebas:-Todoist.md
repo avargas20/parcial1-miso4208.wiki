@@ -24,25 +24,17 @@
 
 Se planea probar el flujo básico de sus funcionalidades principales:
 
-📌 Registro
-
-📌 Iniciar sesión
-
-📌 Crear proyecto
-
-📌 crear tarea
-
-📌 Agregar subtarea
-
-📌 Asignar tarea
-
-📌 Programar tarea
-
-📌 Priorizar tarea
+* Registro
+* Iniciar sesión
+* Crear proyecto
+* crear tarea
+* Agregar subtarea
+* Asignar tarea
+* Programar tarea
+* Priorizar tarea
 
 ## 4. Tipos y niveles de pruebas
 
-| Nivel de prueba | Tipo de prueba |
-|-----------------|----------------|
-| Sistema         | E2E            |
-|                 | Random testing |
+Se realizarán pruebas E2E a nivel de sistema para verificar el funcionamiento del flujo y las funcionalidades descritas en el numeral 3.
+
+Además de lo anterior, se creará un Ripper con el fin de probar diferentes elementos de la aplicación de forma aleatoria.
