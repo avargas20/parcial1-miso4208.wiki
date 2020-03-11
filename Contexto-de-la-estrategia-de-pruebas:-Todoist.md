@@ -18,9 +18,20 @@
 
 ## 2. Objetivos
 * Entender el comportamiento de la aplicación a nivel funcional.
-* Aplicar pruebas E2E y Random Testing para identificar los posibles fallos en el plan gratuito.
+* Aplicar pruebas E2E y Random Testing para identificar los posibles fallas en el plan gratuito.
 
 ## 3. Funcionalidades a probar
-
+* Registro
+* Iniciar sesión
+* Crear proyecto
+* crear tarea
+* Agregar subtarea
+* Asignar tarea
+* Programar tarea
+* Priorizar tarea
 
 ## 4. Tipos y niveles de pruebas
+| Nivel de prueba | Tipo de prueba |
+|-----------------|----------------|
+| Aceptación      | E2E            |
+| Aceptación      | Random testing |
