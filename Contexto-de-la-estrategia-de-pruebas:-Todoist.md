@@ -1,9 +1,9 @@
 ## 1. Contexto
-### Presupuesto
+### 💰 Presupuesto
 * **Recurso Humano:** 2 ingenieros.
 * **Tiempo:** 4 horas/ ingeniero
 
-### Infraestructura
+### ⚙️ Infraestructura
 * Computador IMac
 
 | SO         | macOS Catalina                 |
@@ -13,7 +13,7 @@
 | Memoria    | 8 GB 1867 MHz DDR3             |
 | Gráficos   | Intel HD Graphics 6000 1536 MB |
 
-### Herramientas a usar
+### 🔧 Herramientas a usar
 * Cypress
 
 ## 2. Objetivos
@@ -24,14 +24,14 @@
 
 Se planea probar el flujo básico de sus funcionalidades principales, incluyendo las siguientes características:
 
-* Registro
-* Iniciar sesión
-* Crear proyecto
-* crear tarea
-* Agregar subtarea
-* Asignar tarea
-* Programar tarea
-* Priorizar tarea
+📌 Registro
+📌 Iniciar sesión
+📌 Crear proyecto
+📌 crear tarea
+📌 Agregar subtarea
+📌 Asignar tarea
+📌 Programar tarea
+📌 Priorizar tarea
 
 ## 4. Tipos y niveles de pruebas
 
