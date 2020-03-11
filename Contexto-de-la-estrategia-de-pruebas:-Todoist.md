@@ -22,7 +22,7 @@
 
 ## 3. Funcionalidades a probar
 
-Se planea probar el flujo básico de sus funcionalidades principales, incluyendo las siguientes características:
+Se planea probar el flujo básico de sus funcionalidades principales:
 
 📌 Registro
 
