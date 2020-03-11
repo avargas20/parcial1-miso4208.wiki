@@ -1,1 +1,1 @@
-Welcome to the parcial1-miso4208 wiki!
+## Estrategia de Pruebas - Parcial práctico 1
