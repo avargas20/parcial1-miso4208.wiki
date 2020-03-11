@@ -18,8 +18,9 @@
 
 ## 2. Objetivos
 * Entender el comportamiento de la aplicación a nivel funcional.
-* Aplicar pruebas E2E y Random Testing para identificar los posibles fallos en la funci
+* Aplicar pruebas E2E y Random Testing para identificar los posibles fallos en el plan gratuito.
 
 ## 3. Funcionalidades a probar
+
 
 ## 4. Tipos y niveles de pruebas
