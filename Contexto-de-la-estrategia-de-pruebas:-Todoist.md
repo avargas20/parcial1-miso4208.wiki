@@ -25,7 +25,7 @@
 Se planea probar el flujo básico de sus funcionalidades principales:
 
 * Registro
-* Iniciar sesión (con un correo y contraseña inválidos/ con datos válidos)
+* Iniciar sesión (con datos válidos/inválidos)
 * Crear proyecto
 * crear tarea (con un nombre normal/ con caracteres especiales y mayor longitud)
 * Agregar subtarea
