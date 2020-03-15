@@ -4,7 +4,7 @@
 
 📃 [Estrategia de pruebas](https://github.com/avargas20/parcial1-miso4208/wiki/Contexto-de-la-estrategia-de-pruebas:-Todoist)
 
-🔎 [Resultados obtenidos](https://github.com/avargas20/parcial1-miso4208/wiki/Resultados-obtenidos-Todoist)
+🔎 [Resultados obtenidos](https://github.com/avargas20/parcial1-miso4208/wiki/%F0%9F%94%8E-Resultados-obtenidos:-Todoist)
 
 ***
 
