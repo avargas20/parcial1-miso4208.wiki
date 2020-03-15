@@ -17,7 +17,7 @@
 * Cypress
 
 ## 2. Objetivos
-* Entender el comportamiento de la aplicación a nivel funcional.
+* Entender el comportamiento de la aplicación a nivel funcional (versión gratuita).
 * Aplicar pruebas E2E y Random Testing para identificar los posibles fallas en el plan gratuito.
 
 ## 3. Funcionalidades a probar
@@ -25,16 +25,14 @@
 Se planea probar el flujo básico de sus funcionalidades principales:
 
 * Registro
-* Iniciar sesión
+* Iniciar sesión (con un correo y contraseña inválidos/ con datos válidos)
 * Crear proyecto
-* crear tarea
+* crear tarea (con un nombre normal/ con caracteres especiales y mayor longitud)
 * Agregar subtarea
-* Asignar tarea
 * Programar tarea
 * Priorizar tarea
+* Cerrar sesión
 
 ## 4. Tipos y niveles de pruebas
 
 Se realizarán pruebas E2E a nivel de sistema para verificar el funcionamiento del flujo y las funcionalidades descritas en el numeral 3.
-
-Además de lo anterior, se creará un Ripper con el fin de probar diferentes elementos de la aplicación de forma aleatoria.
