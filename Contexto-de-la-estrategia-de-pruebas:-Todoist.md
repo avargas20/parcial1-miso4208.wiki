@@ -1,7 +1,8 @@
 ## 1. Contexto
 ### 💰 Presupuesto
-* **Recurso Humano:** 2 ingenieros.
-* **Tiempo:** 4 horas/ ingeniero
+* **Recurso Humano:** 1 ingeniero.
+* **Tiempo/persona:** 8 horas
+* **Tiempo/máquina:** 16 horas
 
 ### ⚙️ Infraestructura
 * Computador IMac
