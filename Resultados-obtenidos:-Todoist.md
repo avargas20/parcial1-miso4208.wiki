@@ -1,4 +1,5 @@
 ## Animación de las pruebas realizadas
+![](https://github.com/avargas20/parcial1-miso4208/blob/master/2.%20E2E/Cypress/cypress/screenshots/All%20Specs/test.gif)
 
 ## Defecto encontrado
 
