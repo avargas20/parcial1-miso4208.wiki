@@ -8,7 +8,7 @@ _Semilla_: 1584278138633
 
 _Evidencias del defecto:_ 
 
-<img src="https://github.com/avargas20/parcial1-miso4208/blob/master/RedReader/Defecto1.PNG" width="1000">
+<img src="https://github.com/avargas20/parcial1-miso4208/blob/master/RedReader/Defecto1.PNG">
 
 ## Defecto 2
 
