@@ -94,3 +94,16 @@ _Evidencias del defecto:_
 
 <img src="https://github.com/avargas20/parcial1-miso4208/blob/master/RedReader/Defecto_7_original.gif" width="300">
 <img src="https://github.com/avargas20/parcial1-miso4208/blob/master/RedReader/Defecto_7_modificada.gif" width="300">
+
+## Defecto 8
+
+_Descripción:_ .
+
+_Pasos para reproducirlo:_ 
+
+1) 
+
+_Evidencias del defecto:_ 
+
+<img src="https://github.com/avargas20/parcial1-miso4208/blob/master/RedReader/Defecto_3_original.png" width="300">
+<img src="https://github.com/avargas20/parcial1-miso4208/blob/master/RedReader/Defecto_3_modificada.png" width="300">
