@@ -14,7 +14,5 @@ _Pasos para reproducirlo:_
 
 _Evidencias del defecto:_ 
 
-Versión original:
 <img src="https://github.com/avargas20/parcial1-miso4208/blob/master/RedReader/Defecto_1_original.png" width="300">
-Versión modificada:
 <img src="https://github.com/avargas20/parcial1-miso4208/blob/master/RedReader/Defecto_1_modificada.png" width="300">
