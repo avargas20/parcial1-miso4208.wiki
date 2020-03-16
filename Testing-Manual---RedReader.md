@@ -19,11 +19,11 @@ _Evidencias del defecto:_
 
 ## Defecto 2
 
-_Descripción:_ .
+_Descripción:_ El color de la barra superior difiere en las dos versiones. En la versión original de la aplicación es rojo siendo diferente a la versión modificada en la que es morado.
 
 _Pasos para reproducirlo:_ 
 
-1) 
+1) Ingresar a la aplicación.
 
 _Evidencias del defecto:_ 
 
@@ -32,11 +32,13 @@ _Evidencias del defecto:_
 
 ## Defecto 3
 
-_Descripción:_ .
+_Descripción:_ El texto de una de las opciones de las imágenes listadas, difiere en la dos versiones. Para la versión original es "View in External Browser" mientras que para la versión modificada es "View in MISO4208 Browser".
 
 _Pasos para reproducirlo:_ 
 
-1) 
+1) Ingresar a la aplicación.
+2) Seleccionar algún tema.
+3) Hacer tap sostenido sobre alguna de las imágenes listadas.
 
 _Evidencias del defecto:_ 
 
@@ -45,11 +47,13 @@ _Evidencias del defecto:_
 
 ## Defecto 4
 
-_Descripción:_ .
+_Descripción:_ La opción Accounts tiene diferentes comportamientos en las dos versiones. En la versión original el botón Account permite ver pop-up para agregar cuentas a la app, mientras que en la versión modificada no hace ninguna acción.
 
 _Pasos para reproducirlo:_ 
 
-1) 
+1) Ingresar a la aplicación.
+2) Hacer tap en los tres puntos de la esquina superior derecha.
+3) Seleccionar la opción Accounts.
 
 _Evidencias del defecto:_ 
 
@@ -58,11 +62,13 @@ _Evidencias del defecto:_
 
 ## Defecto 5
 
-_Descripción:_ .
+_Descripción:_ La opción Themes tiene diferentes comportamientos en las dos versiones. En la versión original el botón Themes permite ver pop-up para cambiar el tema a la app, mientras que en la versión modificada muestra un pop-up para agregar cuentasa la app.
 
 _Pasos para reproducirlo:_ 
 
-1) 
+1) Ingresar a la aplicación.
+2) Hacer tap en los tres puntos de la esquina superior derecha.
+3) Seleccionar la opción Themes.
 
 _Evidencias del defecto:_ 
 
@@ -71,11 +77,12 @@ _Evidencias del defecto:_
 
 ## Defecto 6
 
-_Descripción:_ .
+_Descripción:_ La opción Front Page tiene diferentes comportamientos en las dos versiones. En la versión original la opción Front Page permite ver la lista Front Pages, mientras que en la versión modificada muestra la lista All Subredits.
 
 _Pasos para reproducirlo:_ 
 
-1) 
+1) Ingresar a la aplicación.
+2) Hacer tap sobre la opción Front Page.
 
 _Evidencias del defecto:_ 
 
@@ -84,11 +91,12 @@ _Evidencias del defecto:_
 
 ## Defecto 7
 
-_Descripción:_ .
+_Descripción:_ La opción All Subredits tiene diferentes comportamientos en las dos versiones. En la versión original la opción All Subredits permite ver la lista All Subredits, mientras que en la versión modificada muestra la lista Front Pages.
 
 _Pasos para reproducirlo:_ 
 
-1) 
+1) Ingresar a la aplicación.
+2) Hacer tap sobre la opción All Subredits.
 
 _Evidencias del defecto:_ 
 
@@ -97,13 +105,13 @@ _Evidencias del defecto:_
 
 ## Defecto 8
 
-_Descripción:_ .
+_Descripción:_ El texto de color rojo Subscribed Subreddits presenta diferencias entre las versiones. En la versión original el texto aparece en la pantalla principal de la aplicación, mientras que en la versión modificada no aparece.
 
 _Pasos para reproducirlo:_ 
 
-1) 
+1) Ingresar a la aplicación.
 
 _Evidencias del defecto:_ 
 
-<img src="https://github.com/avargas20/parcial1-miso4208/blob/master/RedReader/Defecto_3_original.png" width="300">
-<img src="https://github.com/avargas20/parcial1-miso4208/blob/master/RedReader/Defecto_3_modificada.png" width="300">
+<img src="https://github.com/avargas20/parcial1-miso4208/blob/master/RedReader/Defecto_2_original.png" width="300">
+<img src="https://github.com/avargas20/parcial1-miso4208/blob/master/RedReader/Defecto_2_modificada.png" width="300">
