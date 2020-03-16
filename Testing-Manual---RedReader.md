@@ -118,11 +118,15 @@ _Evidencias del defecto:_
 
 ## Defecto 9
 
-_Descripción:_ El texto de color rojo Subscribed Subreddits presenta diferencias entre las versiones. En la versión original el texto aparece en la pantalla principal de la aplicación, mientras que en la versión modificada no aparece.
+_Descripción:_ La aplicación tiene comportamientos diferentes al consultar la opción What's New. En la versión original de la aplicación muestra el resumen de los cambios de la versión, mientras que en la versión modificada la aplicación se cierra por un error.
 
 _Pasos para reproducirlo:_ 
 
 1) Ingresar a la aplicación.
+2) Hacer tap sobre los tres puntos en la esquina superior derecha.
+3) Seleccionar la opción Settings.
+4) Seleccionar la opción About.
+4) Seleccionar la opción What's New.
 
 _Evidencias del defecto:_ 
 
@@ -131,11 +135,14 @@ _Evidencias del defecto:_
 
 ## Defecto 10
 
-_Descripción:_ El texto de color rojo Subscribed Subreddits presenta diferencias entre las versiones. En la versión original el texto aparece en la pantalla principal de la aplicación, mientras que en la versión modificada no aparece.
+_Descripción:_ El orden de las opciones en el menú About es diferente. En la versión original de la aplicación la opción What's New es la segunda de la lista, mientras que en la versión modificada la opción What's New es la última del listado.
 
 _Pasos para reproducirlo:_ 
 
 1) Ingresar a la aplicación.
+2) Hacer tap sobre los tres puntos en la esquina superior derecha.
+3) Seleccionar la opción Settings.
+4) Seleccionar la opción About.
 
 _Evidencias del defecto:_ 
 
