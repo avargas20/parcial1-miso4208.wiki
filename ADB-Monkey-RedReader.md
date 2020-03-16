@@ -47,3 +47,13 @@ _Evidencias del defecto:_
 
 Estos fueron algunos de los defectos que pudieron ser identificados utilizando el ejecutor de pruebas aleatorias. Analizando el stacktrace de los mismos están relacionados con uno de los errores introducidos, ya que se presentaba un NullPointerException pues al llamar el método onResume(), el método recreateActivityNoAnimation() siempre está siendo llamado con una referencia nula a propósito, ya que se le está pasando desde la clase RefreshableActivity y por ello en la clase General, el método getIntent() siempre lanza la NullPointerException.
 Este error se presenta en varios puntos de la aplicación.
+
+Una forma para reproducir este error es seguir estos pasos:
+
+1) Ingresar a la aplicación.
+2) Hacer tap sobre los tres puntos en la esquina superior derecha.
+3) Seleccionar la opción Settings.
+4) Seleccionar la opción Appearance.
+5) Seleccionar Navbar Colour.
+6) Seleccionar cualquier opción.
+7) Seleccionar Back.
