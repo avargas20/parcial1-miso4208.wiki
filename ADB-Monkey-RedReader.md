@@ -42,5 +42,8 @@ _Evidencias del defecto:_
 
 <img src="https://github.com/avargas20/parcial1-miso4208/blob/master/RedReader/Defecto5.PNG">
 
-_Conclusión sobre el defecto:_ Estos fueron algunos de los defectos que pudieron ser identificados utilizando el ejecutor de pruebas aleatorias. Analizando el stacktrace de los mismos están relacionados con uno de los errores introducidos, ya que se presentaba un NullPointerException pues al llamar el método onResume(), el método recreateActivityNoAnimation() siempre está siendo llamado con una referencia nula a propósito, ya que se le está pasando desde la clase RefreshableActivity y por ello en la clase General, el método getIntent() siempre lanza la NullPointerException.
+
+## Conclusión sobre el defecto:
+
+Estos fueron algunos de los defectos que pudieron ser identificados utilizando el ejecutor de pruebas aleatorias. Analizando el stacktrace de los mismos están relacionados con uno de los errores introducidos, ya que se presentaba un NullPointerException pues al llamar el método onResume(), el método recreateActivityNoAnimation() siempre está siendo llamado con una referencia nula a propósito, ya que se le está pasando desde la clase RefreshableActivity y por ello en la clase General, el método getIntent() siempre lanza la NullPointerException.
 Este error se presenta en varios puntos de la aplicación.
