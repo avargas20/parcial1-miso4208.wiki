@@ -13,4 +13,4 @@
 
 📃 [Estrategia de pruebas](https://github.com/avargas20/parcial1-miso4208/wiki/Contexto-de-la-estrategia-de-pruebas:-RedReader)
 
-🔎 [Resultados obtenidos]()
+🔎 [Resultados obtenidos](https://github.com/avargas20/parcial1-miso4208/wiki/Resultados-obtenidos:-RedReader)
