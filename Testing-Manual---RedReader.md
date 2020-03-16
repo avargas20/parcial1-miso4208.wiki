@@ -115,3 +115,29 @@ _Evidencias del defecto:_
 
 <img src="https://github.com/avargas20/parcial1-miso4208/blob/master/RedReader/Defecto_2_original.png" width="300">
 <img src="https://github.com/avargas20/parcial1-miso4208/blob/master/RedReader/Defecto_2_modificada.png" width="300">
+
+## Defecto 9
+
+_Descripción:_ El texto de color rojo Subscribed Subreddits presenta diferencias entre las versiones. En la versión original el texto aparece en la pantalla principal de la aplicación, mientras que en la versión modificada no aparece.
+
+_Pasos para reproducirlo:_ 
+
+1) Ingresar a la aplicación.
+
+_Evidencias del defecto:_ 
+
+<img src="https://github.com/avargas20/parcial1-miso4208/blob/master/RedReader/Defecto_9_original.gif" width="300">
+<img src="https://github.com/avargas20/parcial1-miso4208/blob/master/RedReader/Defecto_9_modificada.gif" width="300">
+
+## Defecto 10
+
+_Descripción:_ El texto de color rojo Subscribed Subreddits presenta diferencias entre las versiones. En la versión original el texto aparece en la pantalla principal de la aplicación, mientras que en la versión modificada no aparece.
+
+_Pasos para reproducirlo:_ 
+
+1) Ingresar a la aplicación.
+
+_Evidencias del defecto:_ 
+
+<img src="https://github.com/avargas20/parcial1-miso4208/blob/master/RedReader/Defecto_10_original.png" width="300">
+<img src="https://github.com/avargas20/parcial1-miso4208/blob/master/RedReader/Defecto_10_modificada.png" width="300">
