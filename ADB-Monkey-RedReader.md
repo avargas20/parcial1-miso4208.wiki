@@ -2,6 +2,14 @@
 
 Para estas pruebas se realizó la ejecución de diversos ciclos de pruebas Monkey con diferentes semillas, las cuales dieron resultados variados. Cada una de estas ejecuciones se realizó con la aplicación en modo anclado, para impedir que se saliera de la aplicación y diera resultados inesperados. Del mismo modo, las ejecuciones terminaban cuando se presentaba algún error que impidiera el funcionamiento de las aplicaciones.
 
+Para ejecutar estas pruebas se utilizaron los siguientes comandos:
+
+./adb uninstall org.quantumbadger.redreader
+
+./adb install {ruta}/RedReader-modificada.apk
+
+./adb shell monkey -p org.quantumbadger.redreader --pct-syskeys 0 -v 1000000
+
 ## Defecto 1
 
 _Semilla_: 1584278138633
