@@ -1,7 +1,10 @@
 ## Resultados Testing Manual
 
 Para estas pruebas se realizó un análisis estático de código, como sería un Code Review.
-A partir de las diferencias encontradas, se enfocaron las pruebas en los comportamientos particulares afectados por los cambios, encontrando las diferencias esperadas.
+En la siguiente imagen se puede ver una de las diferencias encontradas con el uso de git (git diff).
+<img src="https://github.com/avargas20/parcial1-miso4208/blob/master/RedReader/Diff.PNG">
+
+A partir de las diferencias encontradas, se enfocaron las pruebas en los comportamientos particulares afectados por los cambios, encontrando las 10 diferencias esperadas.
 
 ## Defecto 1
 
@@ -148,3 +151,8 @@ _Evidencias del defecto:_
 
 <img src="https://github.com/avargas20/parcial1-miso4208/blob/master/RedReader/Defecto_10_original.png" width="300">
 <img src="https://github.com/avargas20/parcial1-miso4208/blob/master/RedReader/Defecto_10_modificada.png" width="300">
+
+## Conclusiones:
+
+Los 10 errores introducidos en la aplicación fueron encontrados en diferentes lugares de la misma. Algunos de ellos fueron simples diferencias visuales y algunos funcionales. De este segundo grupo algunos simplemente cambiaron la operación de ciertas funcionalidades mientras que otros de los errores directamente hicieron que la aplicación fallara.
+Dada la imposibilidad de hacer uso de la aplicación Calabash para poder realizar las pruebas en forma BDT, se recurrió a la exploración de forma manual para encontrar la mayoría de defectos.
